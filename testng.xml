@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite">
+
+  <test thread-count="5" name="EndToEnd Framework Test">
+    <classes>
+      <class name="org.premchandtesting.ECommerceTC4Hybrid"/>
+    </classes>
+  </test> <!-- Test -->
+  
+   <test thread-count="5" name="Error Validations Test">
+    <classes>
+      <class name="org.premchandtesting.ECommerceTC02"/>
+    </classes>
+  </test> <!-- Test -->
+  
+   <test thread-count="5" name="IOS Test">
+    <classes>
+      <class name="org.premchandtesting.IOSBasics"/>
+    </classes>
+  </test> <!-- Test -->
+  
+</suite> <!-- Suite -->
